@@ -247,3 +247,10 @@ Requires Python 3.10+. Dependencies: `rich`, `prompt_toolkit`, `pyfiglet`.
 ## License
 
 MIT — see [LICENSE](LICENSE) for details.
+
+
+## ⭐ Star History
+[![Star History Chart](https://api.star-history.com/svg?repos=KirillMokevin/OpenPlanter&type=Date)](https://star-history.com/#KirillMokevin/OpenPlanter&Date)
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
